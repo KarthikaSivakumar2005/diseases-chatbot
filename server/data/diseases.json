@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Flu",
+    "symptoms": ["fever", "cough", "headache", "body pain"],
+    "recommendation": "Take rest and drink plenty of fluids."
+  },
+  {
+    "name": "Common Cold",
+    "symptoms": ["cough", "sneezing", "runny nose"],
+    "recommendation": "Stay hydrated and rest."
+  },
+  {
+    "name": "Migraine",
+    "symptoms": ["headache", "nausea", "light sensitivity"],
+    "recommendation": "Rest in a quiet room."
+  },
+  {
+    "name": "Dengue",
+    "symptoms": ["fever", "headache", "body pain", "nausea"],
+    "recommendation": "Consult a doctor immediately and stay hydrated."
+  },
+  {
+    "name": "Malaria",
+    "symptoms": ["fever", "headache", "vomiting", "body pain"],
+    "recommendation": "Seek medical attention and get a blood test."
+  },
+  {
+    "name": "Typhoid",
+    "symptoms": ["fever", "headache", "stomach pain", "weakness"],
+    "recommendation": "Consult a doctor and take prescribed medication."
+  },
+  {
+    "name": "Food Poisoning",
+    "symptoms": ["vomiting", "stomach pain", "nausea"],
+    "recommendation": "Drink plenty of fluids and seek medical care if severe."
+  },
+  {
+    "name": "COVID-19",
+    "symptoms": ["fever", "cough", "body pain", "headache"],
+    "recommendation": "Isolate yourself and consult a healthcare professional."
+  }
+]
